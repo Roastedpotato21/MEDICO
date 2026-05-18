@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+*.log
+
+# Vite
+dist/
+.env*
+.env.local*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+build/
+out/
+
+# Testing
+coverage/
+*.lcov
+
+# TypeScript
+*.tsbuildinfo

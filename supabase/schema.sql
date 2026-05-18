@@ -1,0 +1,9 @@
+-- Run these files in order inside the Supabase SQL editor:
+-- 1. supabase/01_extensions_and_types.sql
+-- 2. supabase/02_tables.sql
+-- 3. supabase/03_indexes_and_functions.sql
+-- 4. supabase/04_triggers.sql
+-- 5. supabase/05_rls_policies.sql
+-- 6. supabase/06_seed_data.sql
+--
+-- This file is now a guide only, so each backend section lives in its own file.
